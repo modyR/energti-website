@@ -1,0 +1,12 @@
+# Energetica
+
+> Energetica is a renewable energy company in Lebanon (Tripoli) providing solar energy solutions, photovoltaic systems, maintenance contracts and technical consultancy. The site is available in English and Arabic.
+
+## Pages
+- [Home](https://energetica-me.com/): company overview, services, founder, testimonials, clients, partners and contact
+- [Projects](https://energetica-me.com/projects): completed renewable energy projects
+
+## Contact
+- Phone: +961 6 610061
+- Email: support@energetica-me.com
+- Area served: Lebanon

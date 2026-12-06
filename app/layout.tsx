@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
+import JsonLd from "@/components/JsonLd";
+import { SITE_URL } from "@/lib/seo";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -11,6 +13,9 @@ const inter = Inter({
 
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
+  robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 } },
+  twitter: { card: "summary_large_image" },
   title: "Energetica | Renewable Energy Solutions Lebanon",
   description:
     "Electricity is not a luxury, it's a life necessity. Energetica provides solar energy solutions, maintenance contracts, technical consultancy, and renewable energy services across Lebanon.",
@@ -36,7 +41,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${inter.variable}`}>
-      <body className="min-h-full flex flex-col font-sans">{children}</body>
+      <body className="min-h-full flex flex-col font-sans"><JsonLd />{children}</body>
     </html>
   );
 }
