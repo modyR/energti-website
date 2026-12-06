@@ -57,7 +57,7 @@ const SITE_CONTENT_KEYS = [
 
 import { translateDeep } from "@/lib/translationService";
 
-export const dynamic = "force-dynamic"; // always re-fetch from DB on each request
+export const revalidate = 3600; // ISR; refreshed instantly by /api/revalidate when the dashboard saves
 
 export default async function Home() {
   // Fetch all data in parallel

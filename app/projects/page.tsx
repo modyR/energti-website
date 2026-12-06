@@ -6,7 +6,7 @@ import ProjectsContent from "./ProjectsContent";
 
 import { translateDeep } from "@/lib/translationService";
 
-export const dynamic = "force-dynamic";
+export const revalidate = 3600; // ISR; refreshed instantly by /api/revalidate when the dashboard saves
 
 const KEYS = ["projects.title", "projects.subtitle"];
 
